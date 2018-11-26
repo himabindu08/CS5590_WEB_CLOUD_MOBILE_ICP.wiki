@@ -1,45 +1,76 @@
- ## Task 1: Design bubble chart using D3js.
- ## Task 2: Design Android application with login signup and social login.
+Design an Android application with the following features.
 
-### NAME: HIMA BINDU VATSAVAYI
-### CLASS ID:28
+a. Service: Use at least two hardware features like location or Sensors or Media or Camera etc...
 
-### PARTNER NAME: A. APOORVA GEETANJALI
-### CLASS ID:1
+b. API: Use any of the Machine Learning/ Social Media related API (Except the one used in ICP3).
 
-### OBJECTIVE:
-Task 1 : 
-To design bubble chart using D3js.
+c. Storage: Use either firebase or open SQLite or file storage.
 
-Task 2 : 
-To design an Android application with login signup and social login.
+d. Layout: Use at least one grid Layout.
 
-### Approach :
+Name: Apoorva Geetanjali Avadhanula
 
-Task 1 :
-To design bubble chart we created node api to get the data and display them as bubble chart.
+Class Id: 01
 
-Task 2 :
-To design android app we used firebase as database and social login as facebook.
+Partner Name: Hima Bindu Vatsavayi
 
-### SOURCE CODE:
-https://github.com/himabindu08/CS5590_WEB_CLOUD_MOBILE_ICP/tree/master/Mobile/LAB3_MOBILE
+Partner Class Id: 28
 
-### DEMO VIDEO:
-https://www.youtube.com/channel/UCrEMsMW9kn3OgQcmy7FHV_Q
+Objective :
 
-### SCREENSHOTS:
+To design an Android application with the following features.
 
-### TASK 1:
-### Home page
+a. Service: Use at least two hardware features like location or Sensors or Media or Camera etc...
 
-![](https://github.com/himabindu08/CS5590_WEB_CLOUD_MOBILE_ICP/blob/master/Mobile/LAB3_MOBILE/d3/images/output.PNG)
+b. API: Use any of the Machine Learning/ Social Media related API (Except the one used in ICP3).
 
-### TASK 2:
-![](https://github.com/himabindu08/CS5590_WEB_CLOUD_MOBILE_ICP/blob/master/Mobile/LAB3_MOBILE/code/android/images/Screen_1.jpeg)
+c. Storage: Use either firebase or open SQLite or file storage.
 
-![](https://github.com/himabindu08/CS5590_WEB_CLOUD_MOBILE_ICP/blob/master/Mobile/LAB3_MOBILE/code/android/images/Screen_2.jpeg)
+Layout: Use at least one grid Layout.
+Approach :
 
-![](https://github.com/himabindu08/CS5590_WEB_CLOUD_MOBILE_ICP/blob/master/Mobile/LAB3_MOBILE/code/android/images/Screen_3.jpeg)
+Create a login and register page using firebase auth. Create a grid layout to arrange home page buttons. Create a camera application which will analyze the image display its score. Create a map layout to display current location and display location entered by the user.
 
-![](https://github.com/himabindu08/CS5590_WEB_CLOUD_MOBILE_ICP/blob/master/Mobile/LAB3_MOBILE/code/android/images/Screen_4.jpeg)
+Modules List :
+
+Login.
+
+Register.
+
+Home.
+
+Camera.
+
+Maps.
+
+Demo :
+https://drive.google.com/drive/folders/1nTkQlTbApnsduwGrrTvGBFR4sZ1Uj3a3?fbclid=IwAR2r42ozs78yvGwH_gOV2e96UVRlu-rSKWWX2NfhJEOCalQsAjTRWsYm93Y
+
+Source code :
+https://github.com/himabindu08/CS5590_WEB_CLOUD_MOBILE_ICP/tree/master/Mobile/Lab_4
+
+Wiki:
+https://github.com/himabindu08/CS5590_WEB_CLOUD_MOBILE_ICP/wiki
+
+Screenshots :
+1. Login
+
+![](https://github.com/himabindu08/CS5590_WEB_CLOUD_MOBILE_ICP/blob/master/Mobile/Lab_4/images/Screen1.jpg)
+
+2. Register
+
+![](https://github.com/himabindu08/CS5590_WEB_CLOUD_MOBILE_ICP/blob/master/Mobile/Lab_4/images/Screen2.jpg)
+
+3. Home
+
+![](https://github.com/himabindu08/CS5590_WEB_CLOUD_MOBILE_ICP/blob/master/Mobile/Lab_4/images/Screen3.jpg)
+
+4. Camera
+
+![](https://github.com/himabindu08/CS5590_WEB_CLOUD_MOBILE_ICP/blob/master/Mobile/Lab_4/images/Screen4.jpg)
+
+5. Maps
+
+![](https://github.com/himabindu08/CS5590_WEB_CLOUD_MOBILE_ICP/blob/master/Mobile/Lab_4/images/Screen5.jpg)
+
+Thank you
