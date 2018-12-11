@@ -1,76 +1,41 @@
-Design an Android application with the following features.
+###  Design an Android application to display calendar and its events.
 
-a. Service: Use at least two hardware features like location or Sensors or Media or Camera etc...
+Name: HIMA BINDU VATSAVAYI
 
-b. API: Use any of the Machine Learning/ Social Media related API (Except the one used in ICP3).
+Class Id: 28
 
-c. Storage: Use either firebase or open SQLite or file storage.
+Partner Name: A. APOORVA
 
-d. Layout: Use at least one grid Layout.
+Partner Class Id: 01
 
-Name: Apoorva Geetanjali Avadhanula
+### Objective :
 
-Class Id: 01
+To design an Android application to display the calendar and its events.
 
-Partner Name: Hima Bindu Vatsavayi
+### Approach :
 
-Partner Class Id: 28
+We created an android application and display the calendar and its events.
 
-Objective :
+### Demo :
 
-To design an Android application with the following features.
+https://drive.google.com/open?id=1LGFifTX4P3kgG3Blg_9kPlM2RS_Z_H4O
 
-a. Service: Use at least two hardware features like location or Sensors or Media or Camera etc...
+### Source code :
 
-b. API: Use any of the Machine Learning/ Social Media related API (Except the one used in ICP3).
+https://github.com/himabindu08/CS5590_WEB_CLOUD_MOBILE_ICP/tree/master/Mobile/MOBILE_ICP7/ICP_7
 
-c. Storage: Use either firebase or open SQLite or file storage.
+### Screenshots :
 
-Layout: Use at least one grid Layout.
-Approach :
+1.Home Page
 
-Create a login and register page using firebase auth. Create a grid layout to arrange home page buttons. Create a camera application which will analyze the image display its score. Create a map layout to display current location and display location entered by the user.
+![](https://github.com/himabindu08/CS5590_WEB_CLOUD_MOBILE_ICP/blob/master/Mobile/MOBILE_ICP7/ICP_7/images/1.jpg)
 
-Modules List :
+2.Calendar display
 
-Login.
+![](https://github.com/himabindu08/CS5590_WEB_CLOUD_MOBILE_ICP/blob/master/Mobile/MOBILE_ICP7/ICP_7/images/3.jpg)
 
-Register.
+3. Events display
 
-Home.
-
-Camera.
-
-Maps.
-
-Demo :
-https://drive.google.com/drive/folders/1nTkQlTbApnsduwGrrTvGBFR4sZ1Uj3a3?fbclid=IwAR2r42ozs78yvGwH_gOV2e96UVRlu-rSKWWX2NfhJEOCalQsAjTRWsYm93Y
-
-Source code :
-https://github.com/himabindu08/CS5590_WEB_CLOUD_MOBILE_ICP/tree/master/Mobile/Lab_4
-
-Wiki:
-https://github.com/himabindu08/CS5590_WEB_CLOUD_MOBILE_ICP/wiki
-
-Screenshots :
-1. Login
-
-![](https://github.com/himabindu08/CS5590_WEB_CLOUD_MOBILE_ICP/blob/master/Mobile/Lab_4/images/Screen1.jpg)
-
-2. Register
-
-![](https://github.com/himabindu08/CS5590_WEB_CLOUD_MOBILE_ICP/blob/master/Mobile/Lab_4/images/Screen2.jpg)
-
-3. Home
-
-![](https://github.com/himabindu08/CS5590_WEB_CLOUD_MOBILE_ICP/blob/master/Mobile/Lab_4/images/Screen3.jpg)
-
-4. Camera
-
-![](https://github.com/himabindu08/CS5590_WEB_CLOUD_MOBILE_ICP/blob/master/Mobile/Lab_4/images/Screen4.jpg)
-
-5. Maps
-
-![](https://github.com/himabindu08/CS5590_WEB_CLOUD_MOBILE_ICP/blob/master/Mobile/Lab_4/images/Screen5.jpg)
+![](https://github.com/himabindu08/CS5590_WEB_CLOUD_MOBILE_ICP/blob/master/Mobile/MOBILE_ICP7/ICP_7/images/2.jpg)
 
 Thank you
